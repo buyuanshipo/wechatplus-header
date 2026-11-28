@@ -42,6 +42,20 @@ static UIImage *FCHeaderImage(void) {
     return image;
 }
 
+
+#pragma mark - 微信类声明（只声明，编译期用）
+
+@interface NewSettingViewController : UIViewController
+@end
+@interface WCAccountInfoViewController : UIViewController
+@end
+@interface MessageRevokeMgr : NSObject
+@end
+@interface BaseMsgContentLogicController : NSObject
+@end
+@interface BaseMessageCellView : UIView
+@end
+
 #pragma mark - 设置页
 
 @interface FCSwitchCell : UITableViewCell
