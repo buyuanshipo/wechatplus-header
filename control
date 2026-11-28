@@ -1,0 +1,9 @@
+Package: com.fish.wechatplusheader
+Name: WeChatPlus Header
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: 在微信插件设置页顶部加一张圆角图片和一行签名（chat by qwe）
+Maintainer: fish
+Author: fish
+Section: Tweaks
+Depends: mobilesubstrate
